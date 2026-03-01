@@ -1,0 +1,155 @@
+===================================================
+         GYMNASIUM LIGHTING SIMULATION            
+===================================================
+ [ GLOBAL SCENE ]
+  ESC        : Exit Program
+  8          : Cycle Active Viewport (Red Border)
+
+ [ CAMERA MOVEMENT ]
+  W / S      : Move Forward / Backward
+  A / D      : Move Left / Right
+  Q / E      : Yaw Left / Right
+  R / F      : Pitch Up / Down
+  Z / C      : Roll Left / Right
+
+ [ PRESET VIEWS ]
+  UP Arrow   : Isometric View (Orthographic)
+  DOWN Arrow : Top View (Orthographic)
+  LEFT Arrow : Front View (Orthographic)
+  RIGHT Arrow: Inside View (Perspective)
+  M          : Side View (Orthographic)
+  N          : Default Perspective View
+
+ [ EQUIPMENT ANIMATION ]
+  4          : Toggle Exercise Bike
+  9          : Toggle Stair Climber
+  0          : Toggle Elliptical Machine
+
+ [ LIGHTING (Affects Active Viewport Only) ]
+  1          : Toggle Directional Light
+  2          : Toggle Point Lights (10 lights)
+  3          : Toggle Spot Lights (5 lights)
+  5          : Toggle Ambient Component
+  6          : Toggle Diffuse Component
+  7          : Toggle Specular Component
+
+ [ VIEWPORT MODES (All show same view, different lighting) ]
+  Viewport 0 : Top-Left (Combined - All Lights)
+  Viewport 1 : Top-Right (Ambient Only)
+  Viewport 2 : Bottom-Left (Diffuse Only)
+  Viewport 3 : Bottom-Right (Specular Only)
+===================================================
+Current working directory: /Users/mahirazmainhaque/Desktop/Gymnasium
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Isometric (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Top (Orthographic)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Inside (Perspective)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
+View: Side (Orthographic)
